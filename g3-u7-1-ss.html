@@ -1,5 +1,8 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Unit 7-1｜超シンプル版</title>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
@@ -248,7 +251,27 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
   .abar,.home,.spk{display:none;}
   .ans{display:block;}
 }
-</style></head><body>
+</style><style id="sp-fit">/* スマホ幅の横はみ出し対策（画面のみ） */
+@media screen and (max-width:640px){
+ table.kind{table-layout:auto;max-width:100%}
+ table.kind th,table.kind td{padding:2px 4px !important;white-space:normal !important;overflow-wrap:break-word;word-break:normal}
+ table.kind td.k,table.kind td.j{width:auto}
+ table.kind th,table.kind td.k{font-size:8.5pt}
+ table.kind td.e{font-size:9pt}
+ table.kind td.j{font-size:8.5pt}
+ table.kind td *{white-space:normal !important;max-width:100%}
+ table.kind svg{margin-right:2px}
+ .ribbon{flex-wrap:wrap}
+ .ribbon *{white-space:normal !important;min-width:0}
+ .copy.sum{flex-wrap:wrap}
+ .copy.sum *{white-space:normal !important;min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .row,.qmain{max-width:100%;min-width:0}
+ .qmain *{max-width:100%;overflow-wrap:break-word}
+ .lines div.gl{max-width:100%;min-width:0}
+ .lines div.gl i{min-width:0 !important}
+}
+</style>
+</head><body>
 <div class="gauge">
   <div class="cap"></div>
   <div class="body"><div class="fill" id="gfill"></div></div>
