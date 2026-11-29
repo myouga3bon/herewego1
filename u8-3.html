@@ -2,6 +2,9 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unit 8-3｜オンライン版（4ページ）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -707,6 +710,13 @@
   @media print{ .mini{display:none;} .expbox.nohead{display:none;} }
 
   @media print{ .ansbar,.toolbar{display:none;} .sheet{box-shadow:none;margin:0;} }
+</style>
+<style id="sp-fit">/* スマホ幅の表示調整（画面のみ） */
+@media screen and (max-width:640px){
+ .toolbar{flex-wrap:wrap;justify-content:flex-start;gap:6px}
+ .toolbar .modes{flex-wrap:wrap}
+ .toolbar>span,.toolbar button,.toolbar .mbtn{white-space:nowrap}
+}
 </style>
 </head>
 <body>
