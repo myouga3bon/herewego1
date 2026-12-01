@@ -714,6 +714,9 @@
  .toolbar>span,.toolbar button,.toolbar .mbtn{white-space:nowrap}
 }
 </style>
+<style id="modes4">.modes .mbtn.m-mid{border-color:#CBB0EE;background:#F6F0FF;color:#6A23B8;text-decoration:none;}
+@media screen{.toolbar{justify-content:flex-start!important;}.toolbar .modes{margin-left:0!important;margin-right:auto!important;order:-1;}}
+@media screen and (max-width:480px){.toolbar .modes{gap:4px;flex-wrap:nowrap}.toolbar .modes .mbtn{padding-left:7px;padding-right:7px;font-size:12px}}</style>
 </head>
 <body>
 
@@ -757,7 +760,7 @@
 </div>
 
 <section class="sheet">
-  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">基本</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">シンプル</button><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
+  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">くわしく</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">ふつう</button><a class="mbtn m-mid" href="g2-dl-5-mid.html">シンプル</a><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
   <div class="head">
     <div class="tag">Daily Life 5 <small>Here We Go!</small></div>
     <div class="sub"><b>① 会話わかるページ</b><br>教科書 p.68</div>
@@ -848,7 +851,7 @@
     <p class="talk">うしろは どれも <b>原形</b>。<br>　<span class="en">Excuse me.</span>（すみません）で 話しかけてから 使います。</p>
   </div>
 
-  <div class="morehint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている説明を読みたいときは、上の <b>「基本版」</b> を押そう。</div></div>
+  <div class="morehint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている説明を読みたいときは、上の <b>「くわしく」</b> を押そう。</div></div>
   <div class="copy sum">
     <svg><use href="#i-pen"/></svg>
     <div>今回のまとめ　ノートに写す<span class="min">目安 2分</span>
@@ -867,13 +870,13 @@
 </section>
 
 <section class="sheet">
-  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">基本</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">シンプル</button><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="cknote"><i></i>まちがえた問題は 番号を押す</span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
+  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">くわしく</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">ふつう</button><a class="mbtn m-mid" href="g2-dl-5-mid.html">シンプル</a><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="cknote"><i></i>まちがえた問題は 番号を押す</span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
   <div class="head">
     <div class="tag">Daily Life 5 <small>基本事項チェック</small></div>
     <div class="sub"><b>② 会話たしかめページ</b><br></div>
   </div>
 
-    <div class="qhint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている問題もやりたいときは、上の <b>「基本版」</b> を押そう。</div></div>
+    <div class="qhint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている問題もやりたいときは、上の <b>「くわしく」</b> を押そう。</div></div>
   <div class="qsec">
   <h3 class="sec">A　説明の（　）をうめよう<em>語群から選びます</em><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h3>
   <ol class="q numq">
@@ -953,13 +956,13 @@
 </section>
 
 <section class="sheet">
-  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">基本</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">シンプル</button><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="cknote"><i></i>まちがえた問題は 番号を押す</span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
+  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">くわしく</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">ふつう</button><a class="mbtn m-mid" href="g2-dl-5-mid.html">シンプル</a><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="cknote"><i></i>まちがえた問題は 番号を押す</span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
   <div class="head">
     <div class="tag">Daily Life 5 <small>レベル 1・2</small></div>
     <div class="sub"><b>③ 会話かるく使えるページ</b><br></div>
   </div>
 
-    <div class="qhint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている問題もやりたいときは、上の <b>「基本版」</b> を押そう。</div></div>
+    <div class="qhint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている問題もやりたいときは、上の <b>「くわしく」</b> を押そう。</div></div>
   <div class="half qsec">
     <h3 class="sec">レベル1チェック　文法あなうめ<em>日本語に合うように、（　）に1語ずつ入れよう。</em><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h3>
     <div class="hint"><b>コツ</b>　本文を思い出しながら うめよう。</div>
@@ -999,13 +1002,13 @@
 </section>
 
 <section class="sheet">
-  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">基本</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">シンプル</button><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="cknote"><i></i>まちがえた問題は 番号を押す</span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
+  <div class="toolbar"><span class="modes"><button class="mbtn m-base on" data-m="base" onclick="setMode(this,'base')">くわしく</button><button class="mbtn m-sim" data-m="simple" onclick="setMode(this,'simple')">ふつう</button><a class="mbtn m-mid" href="g2-dl-5-mid.html">シンプル</a><a class="mbtn m-ss" href="g2-dl-5-ss.html">超シンプル</a></span><span class="cknote"><i></i>まちがえた問題は 番号を押す</span><span class="spnote"><svg><use href="#i-sound"/></svg>英語を押すと読み上げ</span><button class="spbtn" onclick="toggleSlow(this)">ふつうの速さ</button><button class="kbtn" onclick="toggleKana(this)">ぜんぶカタカナ</button></div>
   <div class="head">
     <div class="tag">Daily Life 5 <small>レベル 3</small></div>
     <div class="sub"><b>④ 会話しっかり使えるページ</b><br></div>
   </div>
 
-    <div class="qhint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている問題もやりたいときは、上の <b>「基本版」</b> を押そう。</div></div>
+    <div class="qhint"><svg style="width:15px;height:15px;flex:none;color:#1F4E9C"><use href="#i-pen"/></svg><div>かくれている問題もやりたいときは、上の <b>「くわしく」</b> を押そう。</div></div>
   <div class="qsec">
     <h3 class="sec">レベル3チェック　和文英訳<em>次の日本語を英語にしよう。</em><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h3>
     <div class="hint"><b>コツ</b>　本文の会話です。声に出して言ってから書こう。</div>
@@ -1443,6 +1446,14 @@ function toggleHint(btn){
   btn.classList.toggle('on', on);
 }
 
+
+/* 他の版から「ふつう」を選んで来たとき */
+if(/[?&]m=futsu(&|$)/.test(location.search)){
+  document.querySelectorAll('.sheet').forEach(function(x){ x.classList.add('simple'); });
+  document.querySelectorAll('.modes .mbtn').forEach(function(b){
+    if(b.dataset.m) b.classList.toggle('on', b.dataset.m === 'simple');
+  });
+}
 </script>
 </body>
 </html>
