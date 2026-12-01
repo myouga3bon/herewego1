@@ -361,9 +361,103 @@ body.pa .card.sum{background:#FFF9E8;border-color:#EED47A} body.pa .card.sum h2 
 </style>
 <style id="v2">
 .plus,.plusL{color:inherit!important;background:none!important;border:0;border-radius:0;padding:0!important;margin:0!important;font-weight:inherit;
-  text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;}
+  text-decoration:underline;text-decoration-color:#FF5CA8;text-decoration-thickness:6px;text-underline-offset:4px;text-decoration-skip-ink:none;}
 .modes{flex-wrap:wrap;justify-content:center;}
 </style>
+<style>
+.p3{border:2px solid var(--line);border-radius:12px;background:#fff;padding:8px 10px;margin:12px 0;}
+.p3 h3{margin:0 0 6px;font-size:16px;color:var(--main);line-height:1.6;}
+.p3 h3 small{display:block;font-size:12px;color:#55616D;font-weight:500;}
+.p3 table{width:100%;border-collapse:collapse;}
+.p3 td{border:1px solid var(--line);padding:4px 6px;font-size:13.5px;line-height:1.7;}
+.p3 td:first-child{white-space:nowrap;font-weight:700;}
+.p3 td .en{font-size:15px;}
+.p3 tr.hit td{background:#FFF3C4;font-weight:900;}
+.p3 p{margin:6px 0 0;font-size:14.5px;line-height:2;}
+.p3 p.p3n{font-size:13px;color:#55616D;}
+</style>
+<style>
+.mini .mh{display:flex!important;align-items:center;flex-wrap:nowrap;gap:6px;white-space:nowrap;}
+.mini .mh .qm{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;flex:none;
+  background:var(--qink);color:#fff;font-size:28px;font-weight:900;line-height:1;}
+.mini .mh .go{margin:0;font-size:min(3.3vw,14px)!important;padding:1px 7px!important;color:#fff;white-space:nowrap;}
+@media (max-width:380px){.mini{padding-left:10px;padding-right:8px}.mini .mh{gap:4px;font-size:13px}.mini .mh .qm{width:32px;height:32px;font-size:23px}}
+</style>
+<style>
+.p3wrap{margin:10px 0 14px;}
+.p3btn{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;cursor:pointer;
+  font:900 16px "Zen Maru Gothic",sans-serif;color:#1F4E9C;background:#EEF6FF;border:2px solid #AECBEC;border-radius:999px;padding:9px 16px;}
+.p3btn small{font-size:12px;white-space:nowrap;}
+.p3btn[aria-expanded="true"]{background:var(--main);border-color:var(--main);color:#fff;}
+.p3body[hidden]{display:none;}
+.p3body .p3{margin:8px 0 0;}
+</style>
+<style>
+.grp{display:grid;grid-template-columns:auto auto 1fr;align-items:center;column-gap:3px;border-bottom:1px dashed var(--line);padding:6px 0;}
+.grp:last-child{border-bottom:0;}
+.grp .lb{width:9.6em;font-size:min(2.9vw,13px);font-weight:900;line-height:1.6;white-space:nowrap;}
+.grp .lb i{font-style:normal;color:var(--main);margin-right:2px;}
+.grp>.ar{color:#8A8F99;font-size:13px;}
+.grp .ws{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:min(2.6vw,18px);}
+.grp .wd{display:flex;flex-direction:column;align-items:center;white-space:nowrap;}
+.box .grp .wd .en.from,.box .grp .wd .en.from *{color:inherit;font-weight:400!important;}
+.grp .wd .dn{color:#8A8F99;font-size:13px;font-weight:900;line-height:1.2;}
+.box .grp .wd .en,.box .grp .ws>.en{font-size:min(3.5vw,18px);font-weight:700;color:var(--verb);line-height:2;}
+.box .grp .ws>.en.from{color:inherit;}
+</style>
+<style>
+.modebar{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.modebar .modes{display:flex;flex-wrap:nowrap;justify-content:flex-start!important;gap:6px;margin-left:0!important;margin-right:0!important;min-width:0;}
+.modebar .mbtn{white-space:nowrap;}
+.ctbtn{flex:none;margin-left:auto;line-height:1.3;white-space:nowrap;}
+.ctbtn .ctbr{display:none;}
+@media screen and (max-width:560px){
+  .modebar{gap:4px;}
+  .modebar .modes{gap:3px!important;}
+  .modebar .modes .mbtn{padding-left:6px!important;padding-right:6px!important;font-size:11.5px!important;}
+  .modebar .ctbtn{font-size:9.5px;padding:2px 6px;border-radius:10px;}
+  .ctbtn .ctbr{display:inline;}
+}
+@media screen and (max-width:374px){.modebar .modes .mbtn{padding-left:4px!important;padding-right:4px!important;font-size:10.5px!important;}}
+@media screen and (max-width:340px){.modebar{gap:2px;}.modebar .modes{gap:2px!important;}.modebar .modes .mbtn{padding-left:3px!important;padding-right:3px!important;font-size:9.5px!important;border-width:1.5px!important;}.modebar .ctbtn{font-size:8px;padding:2px 3px;}}
+.ctbtn{font:700 12px "Zen Maru Gothic",sans-serif;color:#1F4E9C;background:#EEF6FF;border:1.5px solid #AECBEC;border-radius:999px;padding:3px 11px;cursor:pointer;}
+#ctest{display:none;}
+body.ct-open{overflow:hidden;}
+body.ct-open #ctest{display:block;position:fixed;inset:0;z-index:999;background:#6B7480;overflow:auto;}
+.ct-tools{position:sticky;top:0;z-index:2;display:flex;gap:10px;justify-content:center;padding:8px;background:#fff;border-bottom:1px solid #CBD0D6;}
+.ct-tools button{font:700 14px "Zen Maru Gothic",sans-serif;border-radius:999px;padding:6px 18px;cursor:pointer;border:2px solid #AECBEC;background:#EEF6FF;color:#1F4E9C;}
+.ct-sheet{box-sizing:border-box;width:186mm;height:270mm;margin:10px auto;background:#fff;color:#111;padding:0;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;font-family:"Zen Kaku Gothic New","Zen Maru Gothic",sans-serif;text-align:left;line-height:1.5;}
+.ct-sheet .en{font-family:"Lexend",sans-serif;}
+.ct-sheet header{display:flex;align-items:flex-end;justify-content:space-between;gap:5mm;border-bottom:2px solid #111;padding-bottom:2mm;text-align:left;}
+.ct-sheet header h1{font-size:15pt;margin:0;color:#111;text-align:left;line-height:1.4;}
+.ct-sheet header p{font-size:9pt;margin:0;}
+.ct-name{font-size:10pt;white-space:nowrap;}.ct-name i{display:inline-block;width:42mm;border-bottom:1px solid #111;margin-left:2mm;}
+.ct-score{font-size:10pt;white-space:nowrap;border:1.5px solid #111;padding:2mm 3mm;}.ct-score i{display:inline-block;width:14mm;}
+.ct-sheet h2{display:flex;align-items:baseline;gap:2mm;font-size:10.5pt;margin:0 0 1.5mm;color:#111;border-bottom:1px solid #999;padding:0 0 .5mm;}
+.ct-sheet h2 span{margin-left:auto;font-size:8.5pt;font-weight:500;white-space:nowrap;}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm;row-gap:2mm;}
+.ct-q{display:flex;align-items:baseline;gap:2mm;font-size:10.5pt;}.ct-q>em{font-style:normal;flex:none;width:6mm;}.ct-q>div{flex:1;min-width:0;}
+.ct-two{display:flex;flex-direction:column;font-size:11pt;line-height:1.7;}
+.ct-fill{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;line-height:2.3;}
+.ct-fill .en{font-size:11.5pt;white-space:nowrap;width:104mm;}
+.ct-fill small{font-size:9.5pt;}
+.ct-line{height:8.5mm;border-bottom:1px solid #555;}
+.ct-as{justify-content:flex-start;gap:5mm;}
+.ct-as table{width:100%;border-collapse:collapse;}
+.ct-as td{border:1px solid #999;padding:1.6mm 2mm;font-size:10pt;vertical-align:middle;}
+.ct-as td.ct-no{width:9mm;text-align:center;}.ct-as td.ct-an{width:76mm;font-weight:700;font-size:11pt;}
+@media screen{.ct-sheet{padding:8mm;width:202mm;height:286mm;zoom:var(--ctz,1);box-shadow:0 2px 10px rgba(0,0,0,.3);}}
+@media print{
+  .ctbtn{display:none!important;}
+  html body.ct-open{overflow:visible;margin:0!important;padding:0!important;background:#fff!important;}
+  body.ct-open>*:not(#ctest){display:none!important;}
+  body.ct-open #ctest{position:static;background:#fff;overflow:visible;}
+  .ct-tools{display:none!important;}
+  .ct-sheet{margin:0 auto;box-shadow:none;break-inside:avoid;}
+  .ct-qs{break-after:page;}
+}
+</style><style>#ctest .ct-sheet,#ctest .ct-sheet *{font-weight:400!important}</style>
 </head><body class="pa">
 <div class="gauge">
   <div class="cap"></div>
@@ -385,19 +479,19 @@ body.pa .card.sum{background:#FFF9E8;border-color:#EED47A} body.pa .card.sum h2 
 </div>
 <div class="wrap">
 <header>
-  <div class="modes">
+  <div class="modebar"><div class="modes">
     <a class="mbtn m-base" href="u6-1.html">くわしく</a>
     <a class="mbtn m-sim" href="u6-1.html?m=futsu">ふつう</a>
     <span class="mbtn m-mid on">シンプル</span>
     <a class="mbtn m-ss" href="u6-1-ss.html">超シンプル</a>
-  </div>
+  </div><button type="button" class="ctbtn" onclick="openTest()">チェックテスト<br class="ctbr">作成</button></div>
   <h1>彼は サッカーを します<small>Unit 6-1　教科書 p.86〜87</small></h1>
 </header>
 <section class="card c1"><h2><span class="num">1</span><span class="ttl2">今日の文法テーマ！</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
-<div class="hero"><span class="star">★</span><div><span class="row"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>plays<rt>プレイズ</rt></ruby> <ruby>soccer<rt>サッカー</rt></ruby>.</span><span class="com">← play に <b>s</b> をつける！</span></span><span class="row"><span class="en"><ruby>She<rt>シー</rt></ruby> <ruby>likes<rt>ライクス</rt></ruby> <ruby>music<rt>ミューズィック</rt></ruby>.</span><span class="com">← like に <b>s</b> をつける！</span></span><small>彼は サッカーを します ／ 彼女は 音楽が 好きです</small></div></div>
+<div class="hero"><span class="star">★</span><div><span class="row"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>play<b class="plus">s</b><rt>プレイズ</rt></ruby> <ruby>soccer<rt>サッカー</rt></ruby>.</span><span class="com">← play に <b>s</b> をつける！</span></span><span class="row"><span class="en"><ruby>She<rt>シー</rt></ruby> <ruby>like<b class="plus">s</b><rt>ライクス</rt></ruby> <ruby>music<rt>ミューズィック</rt></ruby>.</span><span class="com">← like に <b>s</b> をつける！</span></span><small>彼は サッカーを します ／ 彼女は 音楽が 好きです</small></div></div>
 <p class="big">「<mark>彼は サッカーを します</mark>」のように、<mark>自分でも相手でもない人</mark>がすることを言う文です。</p>
 <p class="big">主語が <span class="en"><ruby>he<rt>ヒー</rt></ruby></span>・<span class="en"><ruby>she<rt>シー</rt></ruby></span> などのとき、<mark>動詞のうしろに <span class="en sx">s</span></mark> がつきます。</p>
-<div class="mini"><div class="mh"><span class="dot"></span>ミニクイズ</div><div class="mq"><span class="go">👆 正しいほうを クリック！</span><br><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は サッカーを します。</span></div><div class="mo"><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>play<rt>プレイ</rt></ruby> <ruby>soccer<rt>サッカー</rt></ruby>.</span></button><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>plays<rt>プレイズ</rt></ruby> <ruby>soccer<rt>サッカー</rt></ruby>.</span></button></div><div class="fb y">そう！　主語が <span class="en"><ruby>he<rt>ヒー</rt></ruby></span> なので <b><span class="en sx">s</span> が必要</b>。</div><div class="fb n">おしい。主語が <span class="en"><ruby>he<rt>ヒー</rt></ruby></span> なので <b><span class="en sx">s</span> が必要</b>。</div></div>
+<div class="mini"><div class="mh"><span class="qm">？</span>ミニクイズ<span class="go">正しいほうをクリック！！</span></div><div class="mq"><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は サッカーを します。</span></div><div class="mo"><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>play<rt>プレイ</rt></ruby> <ruby>soccer<rt>サッカー</rt></ruby>.</span></button><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>plays<rt>プレイズ</rt></ruby> <ruby>soccer<rt>サッカー</rt></ruby>.</span></button></div><div class="fb y">そう！　主語が <span class="en"><ruby>he<rt>ヒー</rt></ruby></span> なので <b><span class="en sx">s</span> が必要</b>。</div><div class="fb n">おしい。主語が <span class="en"><ruby>he<rt>ヒー</rt></ruby></span> なので <b><span class="en sx">s</span> が必要</b>。</div></div>
 </section>
 
 <section class="card c2"><h2><span class="num">2</span><span class="ttl2">基本の文を覚えよう！</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
@@ -408,24 +502,34 @@ body.pa .card.sum{background:#FFF9E8;border-color:#EED47A} body.pa .card.sum h2 
 <div class="sent"><div class="e row"><span class="en"><span class="S"><ruby>She<rt>シー</rt></ruby></span> <span class="V"><ruby>like<b class="plus">s</b><rt>ライクス</rt></ruby></span> <ruby>music<rt>ミューズィック</rt></ruby>.</span><span class="com">← like に <b>s</b> をつける！</span></div><div class="j">彼女は 音楽が 好きです。</div></div>
 <div class="tip"><b>ポイント</b>　<span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>play<rt>プレイ</rt></ruby></span> → <span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>plays<rt>プレイズ</rt></ruby></span>。主語が変わると<mark>動詞の形も変わります</mark>。</div>
 <div class="write">✏️ 基本の文を <b>3回 音読</b>して、<b>3回ずつ 書き写そう</b></div>
-<div class="mini"><div class="mh"><span class="dot"></span>ミニクイズ</div><div class="mq"><span class="go">👆 正しいほうを クリック！</span><br><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は 犬を 飼って います。</span></div><div class="mo"><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>has<rt>ハズ</rt></ruby> <ruby>a<rt>ア</rt></ruby> <ruby>dog<rt>ドッグ</rt></ruby>.</span></button><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> haves <ruby>a<rt>ア</rt></ruby> <ruby>dog<rt>ドッグ</rt></ruby>.</span></button></div><div class="fb y">そう！　<span class="en"><ruby>have<rt>ハヴ</rt></ruby></span> は特別で <b><span class="en"><ruby>has<rt>ハズ</rt></ruby></span></b> に変わります。</div><div class="fb n">おしい。<span class="en"><ruby>have<rt>ハヴ</rt></ruby></span> は特別で <b><span class="en"><ruby>has<rt>ハズ</rt></ruby></span></b> に変わります。</div></div>
+<div class="mini"><div class="mh"><span class="qm">？</span>ミニクイズ<span class="go">正しいほうをクリック！！</span></div><div class="mq"><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は 犬を 飼って います。</span></div><div class="mo"><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>has<rt>ハズ</rt></ruby> <ruby>a<rt>ア</rt></ruby> <ruby>dog<rt>ドッグ</rt></ruby>.</span></button><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> haves <ruby>a<rt>ア</rt></ruby> <ruby>dog<rt>ドッグ</rt></ruby>.</span></button></div><div class="fb y">そう！　<span class="en"><ruby>have<rt>ハヴ</rt></ruby></span> は特別で <b><span class="en"><ruby>has<rt>ハズ</rt></ruby></span></b> に変わります。</div><div class="fb n">おしい。<span class="en"><ruby>have<rt>ハヴ</rt></ruby></span> は特別で <b><span class="en"><ruby>has<rt>ハズ</rt></ruby></span></b> に変わります。</div></div>
 </section>
 
 <section class="card c3"><h2><span class="num">3</span><span class="ttl2">★ plays の s がつくのは この3つのときだけ</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
 <p class="big">ここが今回のヤマです。<br>　<span class="en sx">s</span> をつけるかどうかは、<b>主語だけ</b>で決まります。</p>
 <p class="big">おぼえ方は<b>「わたしとあなた以外の<u>1人</u>は <span class="en sx">s</span>」</b>。<br>　これだけです。<br>　4-1 で習った「わたしは <span class="en"><ruby>am<rt>アム</rt></ruby></span>、あなたは <span class="en"><ruby>are<rt>アー</rt></ruby></span>、ほかの1人は <span class="en"><ruby>is<rt>イズ</rt></ruby></span>」と同じ分け方です。</p>
+<div class="p3wrap"><button type="button" class="p3btn" aria-expanded="false" onclick="toggleP3(this)"><span>三人称単数って 何？</span><small>▼ ひらく</small></button><div class="p3body" hidden><div class="p3"><h3><small>さんにんしょう たんすう</small></h3>
+<table><tbody>
+<tr><td>一人称</td><td>わたし</td><td><span class="en"><ruby>I<rt>アイ</rt></ruby></span></td></tr>
+<tr><td>二人称</td><td>あなた</td><td><span class="en"><ruby>you<rt>ユー</rt></ruby></span></td></tr>
+<tr class="hit"><td>三人称単数</td><td>彼・彼女<br>それ・マイク</td><td><span class="en"><ruby>he<rt>ヒー</rt></ruby></span>・<span class="en"><ruby>she<rt>シー</rt></ruby></span><br><span class="en"><ruby>it<rt>イット</rt></ruby></span>・<span class="en"><ruby>Mike<rt>マイク</rt></ruby></span></td></tr>
+</tbody></table>
+<p><b>わたし・あなた 以外の、1人（1つ）</b> のことです。単数＝1つ。</p>
+<p>→ <b>三人称単数</b> の ふだんの ことを 言うとき、動詞に <b class="plus">s</b> を つけます。これが「<b>三単現の s</b>」です（現＝現在）。</p>
+<p class="p3n">ポイント：2人以上（<span class="en"><ruby>they<rt>ゼイ</rt></ruby></span>＝彼ら）は、三人称単数では ありません。</p></div>
+</div></div>
 <table class="kind kw"><thead><tr><th>主語</th><th>動詞</th><th>れい文</th></tr></thead><tbody><tr><td class="k"><span class="en"><ruby>I<rt>アイ</rt></ruby></span>（わたし）</td><td class="k">そのまま</td><td class="e">I <u>play</u> soccer.</td></tr><tr><td class="k"><span class="en"><ruby>you<rt>ユー</rt></ruby></span>（あなた）</td><td class="k">そのまま</td><td class="e">You <u>play</u> soccer.</td></tr><tr><td class="k"><span class="en"><ruby>he<rt>ヒー</rt></ruby></span>（彼）</td><td class="k">s をつける</td><td class="e">He <u>plays</u> soccer.</td></tr><tr><td class="k"><span class="en"><ruby>she<rt>シー</rt></ruby></span>（彼女）</td><td class="k">s をつける</td><td class="e">She <u>plays</u> soccer.</td></tr><tr><td class="k"><span class="en"><ruby>Mike<rt>マイク</rt></ruby></span>（マイク）</td><td class="k">s をつける</td><td class="e">Mike <u>plays</u> soccer.</td></tr></tbody></table>
-<div class="mini"><div class="mh"><span class="dot"></span>ミニクイズ</div><div class="mq"><span class="go">👆 正しいほうを クリック！</span><br><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は 数学を 勉強します。</span></div><div class="mo"><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>studies<rt>スタディーズ</rt></ruby> <ruby>math<rt>マス</rt></ruby>.</span></button><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> studys <ruby>math<rt>マス</rt></ruby>.</span></button></div><div class="fb y">そう！　<span class="en"><ruby>study<rt>スタディ</rt></ruby></span> は <b><span class="en"><ruby>studies<rt>スタディーズ</rt></ruby></span></b> になります。</div><div class="fb n">おしい。<span class="en"><ruby>study<rt>スタディ</rt></ruby></span> は <b><span class="en"><ruby>studies<rt>スタディーズ</rt></ruby></span></b> になります。</div></div>
+<div class="mini"><div class="mh"><span class="qm">？</span>ミニクイズ<span class="go">正しいほうをクリック！！</span></div><div class="mq"><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は 数学を 勉強します。</span></div><div class="mo"><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>studies<rt>スタディーズ</rt></ruby> <ruby>math<rt>マス</rt></ruby>.</span></button><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> studys <ruby>math<rt>マス</rt></ruby>.</span></button></div><div class="fb y">そう！　<span class="en"><ruby>study<rt>スタディ</rt></ruby></span> は <b><span class="en"><ruby>studies<rt>スタディーズ</rt></ruby></span></b> になります。</div><div class="fb n">おしい。<span class="en"><ruby>study<rt>スタディ</rt></ruby></span> は <b><span class="en"><ruby>studies<rt>スタディーズ</rt></ruby></span></b> になります。</div></div>
 </section>
 
 <section class="card c4"><h2><span class="num">4</span><span class="ttl2">テストによく出ることば</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
 <p class="big"><span class="en"><ruby>he<rt>ヒー</rt></ruby></span>・<span class="en"><ruby>she<rt>シー</rt></ruby></span> の文の形を、<mark>1つずつ まるごと</mark> 覚えよう。</p>
 <table class="kind kw"><thead><tr><th>もとの形 → he・she の形</th><th>意味</th><th>れい</th></tr></thead><tbody><tr><td class="e"><span class="en"><ruby>play<rt>プレイ</rt></ruby></span> → <b class="en V"><ruby>plays<rt>プレイズ</rt></ruby></b></td><td class="k">します</td><td class="e">He <u>plays</u> soccer.</td></tr><tr><td class="e"><span class="en"><ruby>have<rt>ハヴ</rt></ruby></span> → <b class="en V"><ruby>has<rt>ハズ</rt></ruby></b></td><td class="k">飼っています</td><td class="e">He <u>has</u> a dog.</td></tr><tr><td class="e"><span class="en"><ruby>study<rt>スタディ</rt></ruby></span> → <b class="en V"><ruby>studies<rt>スタディーズ</rt></ruby></b></td><td class="k">勉強します</td><td class="e">He <u>studies</u> math.</td></tr><tr><td class="e"><span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span> → <b class="en V"><ruby>watches<rt>ウォッチズ</rt></ruby></b></td><td class="k">見ます</td><td class="e">He <u>watches</u> TV.</td></tr><tr><td class="e"><span class="en"><ruby>go<rt>ゴウ</rt></ruby></span> → <b class="en V"><ruby>goes<rt>ゴウズ</rt></ruby></b></td><td class="k">行きます</td><td class="e">He <u>goes</u> to school.</td></tr></tbody></table>
-<div class="mini"><div class="mh"><span class="dot"></span>ミニクイズ</div><div class="mq"><span class="go">👆 正しいほうを クリック！</span><br><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は テレビを 見ます。</span></div><div class="mo"><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> watchs <ruby>TV<rt>ティーヴィー</rt></ruby>.</span></button><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>watches<rt>ウォッチズ</rt></ruby> <ruby>TV<rt>ティーヴィー</rt></ruby>.</span></button></div><div class="fb y">そう！　<span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span> は <b><span class="en"><ruby>watches<rt>ウォッチズ</rt></ruby></span></b> になります。</div><div class="fb n">おしい。<span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span> は <b><span class="en"><ruby>watches<rt>ウォッチズ</rt></ruby></span></b> になります。</div></div>
+<div class="mini"><div class="mh"><span class="qm">？</span>ミニクイズ<span class="go">正しいほうをクリック！！</span></div><div class="mq"><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は テレビを 見ます。</span></div><div class="mo"><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> watchs <ruby>TV<rt>ティーヴィー</rt></ruby>.</span></button><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>watches<rt>ウォッチズ</rt></ruby> <ruby>TV<rt>ティーヴィー</rt></ruby>.</span></button></div><div class="fb y">そう！　<span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span> は <b><span class="en"><ruby>watches<rt>ウォッチズ</rt></ruby></span></b> になります。</div><div class="fb n">おしい。<span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span> は <b><span class="en"><ruby>watches<rt>ウォッチズ</rt></ruby></span></b> になります。</div></div>
 </section>
 
 <section class="card prac c5"><h2><span class="num">5</span><span class="ttl2">やって みよう</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
-<p class="big">ぜんぶで <b>23もん</b>。できなくても だいじょうぶ。<b>答えを見てから、もう一度</b> やれば それで よいです。</p>
+<p class="big">ぜんぶで <b>21もん</b>。できなくても だいじょうぶ。<b>答えを見てから、もう一度</b> やれば それで よいです。</p>
 <div class="cknote"><i></i><span>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</span></div>
 <div class="q"><div class="qh"><span class="n2">1</span>まちがいを 直そう</div>
 <p class="qs">正しい文を ノートに書こう。（3問）</p>
@@ -437,7 +541,7 @@ body.pa .card.sum{background:#FFF9E8;border-color:#EED47A} body.pa .card.sum h2 
 <div class="abar"><button class="abtn" onclick="toggleAns(this)">答えを見る</button></div>
 </div>
 <div class="q"><div class="qh"><span class="n2">2</span>（　）に 1つ 入れよう</div>
-<p class="qs">上の カード を 見ながらで かまいません。（10問）</p>
+<p class="qs">上の カード を 見ながらで かまいません。（8問）</p>
 <ol class="items">
 <li><button class="qn" onclick="mark(this)">1</button><div class="it"><div class="ja">彼はサッカーをします。</div><div class="qq"><span class="en">He<span class="bl " data-a="plays"></span>soccer.</span></div><div class="why">主語が <span class="en"><ruby>he<rt>ヒー</rt></ruby></span> なので <b><span class="en"><ruby>plays<rt>プレイズ</rt></ruby></span></b>。</div></div></li>
 <li><button class="qn" onclick="mark(this)">2</button><div class="it"><div class="ja">わたしはサッカーをします。</div><div class="qq"><span class="en">I<span class="bl " data-a="play"></span>soccer.</span></div><div class="why">主語が <span class="en"><ruby>I<rt>アイ</rt></ruby></span> なので <b>そのまま</b>。1番とくらべよう。</div></div></li>
@@ -446,9 +550,7 @@ body.pa .card.sum{background:#FFF9E8;border-color:#EED47A} body.pa .card.sum h2 
 <li><button class="qn" onclick="mark(this)">5</button><div class="it"><div class="ja">彼女は数学を勉強します。</div><div class="qq"><span class="en">She<span class="bl " data-a="studies"></span>math.</span></div><div class="why"><span class="en"><ruby>study<rt>スタディ</rt></ruby></span> は <b><span class="en"><ruby>studies<rt>スタディーズ</rt></ruby></span></b>。まるごと覚えよう。</div></div></li>
 <li><button class="qn" onclick="mark(this)">6</button><div class="it"><div class="ja">彼はテレビを見ます。</div><div class="qq"><span class="en">He<span class="bl " data-a="watches"></span>TV.</span></div><div class="why"><span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span> は <b><span class="en"><ruby>watches<rt>ウォッチズ</rt></ruby></span></b>。まるごと覚えよう。</div></div></li>
 <li><button class="qn" onclick="mark(this)">7</button><div class="it"><div class="ja">彼は学校へ行きます。</div><div class="qq"><span class="en">He<span class="bl " data-a="goes"></span>to school.</span></div><div class="why"><span class="en"><ruby>go<rt>ゴウ</rt></ruby></span> は <b><span class="en"><ruby>goes<rt>ゴウズ</rt></ruby></span></b>。まるごと覚えよう。</div></div></li>
-<li><button class="qn" onclick="mark(this)">8</button><div class="it"><div class="ja">彼は生徒です。</div><div class="qq"><span class="en">He<span class="bl " data-a="is"></span>a student.</span></div><div class="why">「どんな人か」なので <b><span class="en"><ruby>is<rt>イズ</rt></ruby></span></b>。動作ではありません。</div></div></li>
-<li><button class="qn" onclick="mark(this)">9</button><div class="it"><div class="ja">あなたは音楽が好きです。</div><div class="qq"><span class="en">You<span class="bl " data-a="like"></span>music.</span></div><div class="why"><span class="en"><ruby>you<rt>ユー</rt></ruby></span> なので <b>そのまま</b>。3番とくらべよう。</div></div></li>
-<li><button class="qn" onclick="mark(this)">10</button><div class="it"><div class="ja">エマは毎日料理をします。</div><div class="qq"><span class="en">Emma<span class="bl " data-a="cooks"></span>every day.</span></div><div class="why">名前が主語。<b><span class="en"><ruby>cooks<rt>クックス</rt></ruby></span></b>。</div></div></li>
+<li><button class="qn" onclick="mark(this)">8</button><div class="it"><div class="ja">あなたは音楽が好きです。</div><div class="qq"><span class="en">You<span class="bl " data-a="like"></span>music.</span></div><div class="why"><span class="en"><ruby>you<rt>ユー</rt></ruby></span> なので <b>そのまま</b>。3番とくらべよう。</div></div></li>
 </ol>
 <div class="abar"><button class="abtn" onclick="toggleAns(this)">答えを見る</button></div>
 </div>
@@ -482,7 +584,7 @@ body.pa .card.sum{background:#FFF9E8;border-color:#EED47A} body.pa .card.sum h2 
 <div class="write">✏️ <b>ノートに写そう！</b></div>
 <div class="box b1"><h3>① s をつける</h3><p><span class="S">He・She・人の名前（1人）</span> → 動詞に <b class="plusL">s</b></p><p class="row"><span class="en">He play<b class="plus">s</b> soccer.</span><span class="com">← play に <b>s</b> をつける！</span></p><p class="row"><span class="en">She like<b class="plus">s</b> music.</span><span class="com">← like に <b>s</b> をつける！</span></p></div>
 <div class="box b2"><h3>② そのまま</h3><p><span class="S">I・You</span> → そのまま</p><p class="row"><span class="en">I play soccer.</span><span class="com">← I は そのまま！</span></p></div>
-<div class="box b3"><h3>③ 形に 気をつける ことば</h3><ul class="forms"><li><span class="en"><ruby>wash<rt>ウォッシュ</rt></ruby></span><i>→</i><b class="en"><ruby>washes<rt>ウォッシズ</rt></ruby></b><span class="com">← sh は <b>es</b> をつける！</span></li><li><span class="en"><ruby>watch<rt>ウォッチ</rt></ruby></span><i>→</i><b class="en"><ruby>watches<rt>ウォッチズ</rt></ruby></b><span class="com">← ch は <b>es</b> をつける！</span></li><li><span class="en"><ruby>go<rt>ゴウ</rt></ruby></span><i>→</i><b class="en"><ruby>goes<rt>ゴウズ</rt></ruby></b><span class="com">← o は <b>es</b> をつける！</span></li><li><span class="en"><ruby>study<rt>スタディ</rt></ruby></span><i>→</i><b class="en"><ruby>studies<rt>スタディーズ</rt></ruby></b><span class="com">← y は <b>ies</b> に する！</span></li><li><span class="en"><ruby>try<rt>トライ</rt></ruby></span><i>→</i><b class="en"><ruby>tries<rt>トライズ</rt></ruby></b><span class="com">← y は <b>ies</b> に する！</span></li><li><span class="en"><ruby>have<rt>ハヴ</rt></ruby></span><i>→</i><b class="en"><ruby>has<rt>ハズ</rt></ruby></b><span class="com">← <b>has</b> に かわる！</span></li><li><span class="en"><ruby>play<rt>プレイ</rt></ruby></span><i>→</i><b class="en"><ruby>plays<rt>プレイズ</rt></ruby></b><span class="com">← y のまま <b>s</b>！</span></li></ul></div>
+<div class="box b3"><h3>③ 形に 気をつける ことば</h3><div class="groups"><div class="grp"><span class="lb"><i>◆</i>そのまま <b>s</b> つける</span><span class="ar">→</span><span class="ws"><span class="wd"><span class="en from"><ruby>play<rt>プレイ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>play<b class="plus">s</b><rt>プレイズ</rt></ruby></span></span><span class="wd"><span class="en from"><ruby>like<rt>ライク</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>like<b class="plus">s</b><rt>ライクス</rt></ruby></span></span></span></div><div class="grp"><span class="lb"><i>◆</i><b>es</b> を つける</span><span class="ar">→</span><span class="ws"><span class="wd"><span class="en from"><ruby>wash<rt>ウォッシュ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>wash<b class="plus">es</b><rt>ウォッシズ</rt></ruby></span></span><span class="wd"><span class="en from"><ruby>watch<rt>ウォッチ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>watch<b class="plus">es</b><rt>ウォッチズ</rt></ruby></span></span><span class="wd"><span class="en from"><ruby>go<rt>ゴウ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>go<b class="plus">es</b><rt>ゴウズ</rt></ruby></span></span></span></div><div class="grp"><span class="lb"><i>◆</i><b>y</b> を <b>ies</b> に 変える</span><span class="ar">→</span><span class="ws"><span class="wd"><span class="en from"><ruby>study<rt>スタディ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>stud<b class="plus">ies</b><rt>スタディーズ</rt></ruby></span></span><span class="wd"><span class="en from"><ruby>try<rt>トライ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>tr<b class="plus">ies</b><rt>トライズ</rt></ruby></span></span></span></div><div class="grp"><span class="lb"><i>◆</i>とくべつ</span><span class="ar">→</span><span class="ws"><span class="wd"><span class="en from"><ruby>have<rt>ハヴ</rt></ruby></span><span class="dn">↓</span><span class="en"><ruby>has<rt>ハズ</rt></ruby></span></span></span></div></div></div>
 </section>
 <div class="foot">
   <span class="spk">英語を押すと ゆっくり読みます</span>
@@ -610,6 +712,54 @@ function redo(btn){
     u.onend = u.onerror = function(){ el.classList.remove('playing'); };
     try{ speechSynthesis.speak(u); }catch(err){ el.classList.remove('playing'); }
   });
+})();
+</script>
+<script>
+function toggleP3(btn){
+  var open = btn.getAttribute('aria-expanded') !== 'true';
+  btn.setAttribute('aria-expanded', open);
+  btn.nextElementSibling.hidden = !open;
+  btn.querySelector('small').textContent = open ? '▲ とじる' : '▼ ひらく';
+}
+</script>
+<div id="ctest"><div class="ct-tools"><button type="button" onclick="window.print()">印刷する</button><button type="button" onclick="closeTest()">とじる</button></div><div class="ct-sheet ct-qs"><header><div><h1>Unit 6-1　チェックテスト</h1><p>三単現の s　彼は ～します　／　目安 10分</p></div><div class="ct-name">名前<i></i></div><div class="ct-score"><i></i>／100点</div></header><section><h2><b>①</b> 正しい ほうの 記号を ○で かこもう。<span>5点×4＝20点</span></h2><div class="ct-list ct-grid"><div class="ct-q"><em>(1)</em><div><div class="ja">彼は サッカーを します。</div><div class="en ct-two"><span>ア　He plays soccer.</span><span>イ　He play soccer.</span></div></div></div><div class="ct-q"><em>(2)</em><div><div class="ja">彼は 数学を 勉強します。</div><div class="en ct-two"><span>ア　He studys math.</span><span>イ　He studies math.</span></div></div></div><div class="ct-q"><em>(3)</em><div><div class="ja">彼は 犬を 飼っています。</div><div class="en ct-two"><span>ア　He haves a dog.</span><span>イ　He has a dog.</span></div></div></div><div class="ct-q"><em>(4)</em><div><div class="ja">彼は テレビを 見ます。</div><div class="en ct-two"><span>ア　He watches TV.</span><span>イ　He watchs TV.</span></div></div></div></div></section><section><h2><b>②</b> （　）に 英語を 1語 入れよう。［　］が あるときは、形を 考えて 書こう。<span>5点×6＝30点</span></h2><div class="ct-list"><div class="ct-q"><em>(1)</em><div class="ct-fill"><span class="ja">彼女は 音楽が 好きです。</span><span class="en">She （　　　　　　） music.　<small>［like］</small></span></div></div><div class="ct-q"><em>(2)</em><div class="ct-fill"><span class="ja">わたしは サッカーを します。</span><span class="en">I （　　　　　　） soccer.　<small>［play］</small></span></div></div><div class="ct-q"><em>(3)</em><div class="ct-fill"><span class="ja">マイクは 音楽が 好きです。</span><span class="en">Mike （　　　　　　） music.　<small>［like］</small></span></div></div><div class="ct-q"><em>(4)</em><div class="ct-fill"><span class="ja">あなたは 音楽が 好きです。</span><span class="en">You （　　　　　　） music.　<small>［like］</small></span></div></div><div class="ct-q"><em>(5)</em><div class="ct-fill"><span class="ja">マイクは 犬を 飼っています。</span><span class="en">Mike （　　　　　　） a dog.　<small>［have］</small></span></div></div><div class="ct-q"><em>(6)</em><div class="ct-fill"><span class="ja">彼女は 学校へ 行きます。</span><span class="en">She （　　　　　　） to school.　<small>［go］</small></span></div></div></div></section><section><h2><b>③</b> まちがいを 直して、正しい文を 書こう。<span>8点×2＝16点</span></h2><div class="ct-list"><div class="ct-q"><em>(1)</em><div><div class="ja">マイクは サッカーを します。　<span class="en">× Mike is play soccer.</span></div><div class="ct-line"></div></div></div><div class="ct-q"><em>(2)</em><div><div class="ja">彼女は 数学を 勉強します。　<span class="en">× She studys math.</span></div><div class="ct-line"></div></div></div></div></section><section><h2><b>④</b> ならべかえて、文を 書こう。（さいごに . か ? を つける）<span>8点×2＝16点</span></h2><div class="ct-list"><div class="ct-q"><em>(1)</em><div><div class="ja">彼は 音楽が 好きです。　<span class="en">（ music / He / likes ）</span></div><div class="ct-line"></div></div></div><div class="ct-q"><em>(2)</em><div><div class="ja">彼は 学校へ 行きます。　<span class="en">（ to school / goes / He ）</span></div><div class="ct-line"></div></div></div></div></section><section><h2><b>⑤</b> 日本語を 英語に しよう。<span>9点×2＝18点</span></h2><div class="ct-list"><div class="ct-q"><em>(1)</em><div><div class="ja">彼女は サッカーを します。</div><div class="ct-line"></div></div></div><div class="ct-q"><em>(2)</em><div><div class="ja">マイクは 数学を 勉強します。</div><div class="ct-line"></div></div></div></div></section></div><div class="ct-sheet ct-as"><header><div><h1>Unit 6-1　チェックテスト　解答・解説</h1><p>三単現の s　彼は ～します</p></div></header><section><h2><b>①</b> 正しい ほうの 記号を ○で かこもう<span>各5点</span></h2><table><tr><td class="ct-no">(1)</td><td class="ct-an en">ア　He plays soccer.</td><td class="ct-ex">He の ときは play に s</td></tr><tr><td class="ct-no">(2)</td><td class="ct-an en">イ　He studies math.</td><td class="ct-ex">study は studies</td></tr><tr><td class="ct-no">(3)</td><td class="ct-an en">イ　He has a dog.</td><td class="ct-ex">have は has に かわる</td></tr><tr><td class="ct-no">(4)</td><td class="ct-an en">ア　He watches TV.</td><td class="ct-ex">watch は es を つける</td></tr></table></section><section><h2><b>②</b> （　）に 英語を 1語 入れよう<span>各5点</span></h2><table><tr><td class="ct-no">(1)</td><td class="ct-an en">likes</td><td class="ct-ex">She なので s</td></tr><tr><td class="ct-no">(2)</td><td class="ct-an en">play</td><td class="ct-ex">I は そのまま</td></tr><tr><td class="ct-no">(3)</td><td class="ct-an en">likes</td><td class="ct-ex">人の名前（1人）なので s</td></tr><tr><td class="ct-no">(4)</td><td class="ct-an en">like</td><td class="ct-ex">You は そのまま</td></tr><tr><td class="ct-no">(5)</td><td class="ct-an en">has</td><td class="ct-ex">have は has</td></tr><tr><td class="ct-no">(6)</td><td class="ct-an en">goes</td><td class="ct-ex">go は es を つける</td></tr></table></section><section><h2><b>③</b> まちがいを 直して、正しい文を 書こう<span>各8点</span></h2><table><tr><td class="ct-no">(1)</td><td class="ct-an en">Mike plays soccer.</td><td class="ct-ex">is は いらない、play に s</td></tr><tr><td class="ct-no">(2)</td><td class="ct-an en">She studies math.</td><td class="ct-ex">y を ies に する</td></tr></table></section><section><h2><b>④</b> ならべかえて、文を 書こう<span>各8点</span></h2><table><tr><td class="ct-no">(1)</td><td class="ct-an en">He likes music.</td><td class="ct-ex">だれが → どうする → 何を の 順</td></tr><tr><td class="ct-no">(2)</td><td class="ct-an en">He goes to school.</td><td class="ct-ex">go は goes</td></tr></table></section><section><h2><b>⑤</b> 日本語を 英語に しよう<span>各9点</span></h2><table><tr><td class="ct-no">(1)</td><td class="ct-an en">She plays soccer.</td><td class="ct-ex">She なので plays</td></tr><tr><td class="ct-no">(2)</td><td class="ct-an en">Mike studies math.</td><td class="ct-ex">study は studies</td></tr></table></section></div></div>
+<script>
+(function(){
+  var box = document.getElementById('ctest'), page = null;
+  function fit(){ box.style.setProperty('--ctz', Math.min(1, (window.innerWidth - 16) / 764)); }
+  window.openTest = function(){
+    if(!page){ page = document.createElement('style'); page.textContent = '@page{size:A4;margin:12mm}'; }
+    document.head.appendChild(page);
+    document.body.classList.add('ct-open'); box.scrollTop = 0; fit();
+    setTimeout(function(){ window.print(); }, 400);
+  };
+  window.closeTest = function(){ document.body.classList.remove('ct-open'); if(page) page.remove(); };
+  window.addEventListener('resize', fit);
+})();
+</script>
+<style id="fitrow">
+.row.wr{flex-wrap:wrap!important;row-gap:0;}
+.row.wr>.en{white-space:normal!important;min-width:0;max-width:100%;}
+.ct-sheet .ct-line{height:7.6mm;}
+.ct-sheet .ct-fill{line-height:2.1;}
+.ct-sheet .ct-fill .en{font-size:11pt;}
+</style>
+<script id="fitjs">
+(function(){
+  function fit(){
+    document.querySelectorAll('.card .row').forEach(function(r){
+      r.classList.remove('wr');
+      if(!r.offsetParent) return;
+      var card = r.closest('.card'), limit = card.getBoundingClientRect().right - 10;
+      var over = r.scrollWidth > r.clientWidth + 1 || Array.prototype.some.call(r.children, function(c){ return c.getBoundingClientRect().right > limit; });
+      if(over) r.classList.add('wr');
+    });
+  }
+  window.addEventListener('load', fit);
+  window.addEventListener('resize', fit);
+  if(document.fonts) document.fonts.ready.then(fit);
+  document.addEventListener('click', function(){ setTimeout(fit, 30); });
+  fit();
 })();
 </script>
 </body></html>
