@@ -271,6 +271,10 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
  .lines div.gl i{min-width:0 !important}
 }
 </style>
+<style id="modes4">.modes .mbtn.m-base{border-color:#9BC96B;background:#F5FBEC;color:#3C7A14;}
+a.mbtn.m-mid{border-color:#CBB0EE;background:#F6F0FF;color:#6A23B8;}
+.modes{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;margin-left:0!important;margin-right:0!important;gap:6px;}
+@media screen and (max-width:480px){.modes{gap:3px!important;flex-wrap:nowrap}.modes .mbtn{padding-left:7px!important;padding-right:7px!important;font-size:12px!important;white-space:nowrap}}</style>
 </head><body>
 <div class="gauge">
   <div class="cap"></div>
@@ -293,8 +297,9 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <div class="wrap">
 <header>
   <div class="modes">
-    <a class="mbtn m-base" href="u2-2.html">基本</a>
-    <a class="mbtn m-sim" href="u2-2.html">シンプル</a>
+    <a class="mbtn m-base" href="u2-2.html">くわしく</a>
+    <a class="mbtn m-sim" href="u2-2.html?m=futsu">ふつう</a>
+    <a class="mbtn m-mid" href="u2-2-mid.html">シンプル</a>
     <span class="mbtn m-ss on">超シンプル</span>
   </div>
   <h1>あなたは サッカーが 好きですか<small>Unit 2-2　教科書 p.40〜41</small></h1>
@@ -328,16 +333,16 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <table class="kind kw">
       <thead><tr><th>ことば</th><th>意味</th><th>れい</th></tr></thead>
       <tbody>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>Do<rt>ドゥー</rt></ruby> <ruby>you<rt>ユー</rt></ruby></span></td><td class="k">あなたは ～ しますか</td><td class="e"><u>Do you</u> like soccer?</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>Yes<rt>イエス</rt></ruby>, <ruby>I<rt>アイ</rt></ruby> <ruby>do<rt>ドゥー</rt></ruby>.</span></td><td class="k">はい、します</td><td class="e">Do you play tennis? — <u>Yes, I do.</u></td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>No<rt>ノウ</rt></ruby>, <ruby>I<rt>アイ</rt></ruby> <ruby>don&#39;t<rt>ドウント</rt></ruby>.</span></td><td class="k">いいえ、しません</td><td class="e">Do you play tennis? — <u>No, I don&#39;t.</u></td></tr>
+        <tr><td class="k"><span class="en"><ruby>Do<rt>ドゥー</rt></ruby> <ruby>you<rt>ユー</rt></ruby></span></td><td class="k">あなたは ～ しますか</td><td class="e"><u>Do you</u> like soccer?</td></tr>
+        <tr><td class="k"><span class="en"><ruby>Yes<rt>イエス</rt></ruby>, <ruby>I<rt>アイ</rt></ruby> <ruby>do<rt>ドゥー</rt></ruby>.</span></td><td class="k">はい、します</td><td class="e">Do you play tennis? — <u>Yes, I do.</u></td></tr>
+        <tr><td class="k"><span class="en"><ruby>No<rt>ノウ</rt></ruby>, <ruby>I<rt>アイ</rt></ruby> <ruby>don&#39;t<rt>ドウント</rt></ruby>.</span></td><td class="k">いいえ、しません</td><td class="e">Do you play tennis? — <u>No, I don&#39;t.</u></td></tr>
       </tbody>
     </table>
 </section>
 
 <section class="card prac"><h2><span class="num">5</span><span class="ttl2">やって みよう</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
 <p class="big">ぜんぶで <b>23もん</b>。できなくても だいじょうぶ。<b>答えを見てから、もう一度</b> やれば それで よいです。</p>
-<div class="cknote"><i></i>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</div>
+<div class="cknote"><i></i><span>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</span></div>
 <div class="q"><div class="qh"><span class="n2">1</span>どちらが 正しい？</div>
 <p class="qs">えらんで、（　）に ア か イ を 書こう。（3問）</p>
 <ol class="items">
