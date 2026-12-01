@@ -271,6 +271,10 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
  .lines div.gl i{min-width:0 !important}
 }
 </style>
+<style id="modes4">.modes .mbtn.m-base{border-color:#9BC96B;background:#F5FBEC;color:#3C7A14;}
+a.mbtn.m-mid{border-color:#CBB0EE;background:#F6F0FF;color:#6A23B8;}
+.modes{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;margin-left:0!important;margin-right:0!important;gap:6px;}
+@media screen and (max-width:480px){.modes{gap:3px!important;flex-wrap:nowrap}.modes .mbtn{padding-left:7px!important;padding-right:7px!important;font-size:12px!important;white-space:nowrap}}</style>
 </head><body>
 <div class="gauge">
   <div class="cap"></div>
@@ -293,8 +297,9 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <div class="wrap">
 <header>
   <div class="modes">
-    <a class="mbtn m-base" href="dl-5.html">基本</a>
-    <a class="mbtn m-sim" href="dl-5.html">シンプル</a>
+    <a class="mbtn m-base" href="dl-5.html">くわしく</a>
+    <a class="mbtn m-sim" href="dl-5.html?m=futsu">ふつう</a>
+    <a class="mbtn m-mid" href="dl-5-mid.html">シンプル</a>
     <span class="mbtn m-ss on">超シンプル</span>
   </div>
   <h1>どのくらいの 費用が かかりますか<small>Daily Life 5　教科書 p.113</small></h1>
@@ -326,11 +331,11 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <table class="kind kw">
       <thead><tr><th>ことば</th><th>意味</th><th>れい</th></tr></thead>
       <tbody>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>up<rt>アップ</rt></ruby> <ruby>to<rt>トゥ</rt></ruby> ～</span></td><td class="k">～まで</td><td class="e">up to three cards（3枚まで）</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>over<rt>オウバー</rt></ruby> ～</span></td><td class="k">～より上</td><td class="e">over 10 years old（10歳以上）</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en">～ <ruby>off<rt>オフ</rt></ruby></span></td><td class="k">～引き</td><td class="e">40% off（40%引き）</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en">～ <ruby>only<rt>オウンリー</rt></ruby></span></td><td class="k">～だけ</td><td class="e">students only（学生のみ）</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>for<rt>フォー</rt></ruby> one <ruby>person<rt>パースン</rt></ruby></span></td><td class="k">1人につき</td><td class="e">¥500 for one person</td></tr>
+        <tr><td class="k"><span class="en"><ruby>up<rt>アップ</rt></ruby> <ruby>to<rt>トゥ</rt></ruby> ～</span></td><td class="k">～まで</td><td class="e">up to three cards（3枚まで）</td></tr>
+        <tr><td class="k"><span class="en"><ruby>over<rt>オウバー</rt></ruby> ～</span></td><td class="k">～より上</td><td class="e">over 10 years old（10歳以上）</td></tr>
+        <tr><td class="k"><span class="en">～ <ruby>off<rt>オフ</rt></ruby></span></td><td class="k">～引き</td><td class="e">40% off（40%引き）</td></tr>
+        <tr><td class="k"><span class="en">～ <ruby>only<rt>オウンリー</rt></ruby></span></td><td class="k">～だけ</td><td class="e">students only（学生のみ）</td></tr>
+        <tr><td class="k"><span class="en"><ruby>for<rt>フォー</rt></ruby> one <ruby>person<rt>パースン</rt></ruby></span></td><td class="k">1人につき</td><td class="e">¥500 for one person</td></tr>
       </tbody>
     </table>
 <div class="mini"><div class="mh"><span class="dot"></span>ちょっと チェック</div><div class="mq">（　）に 入るのは どっち？<br><span style="font-size:14px;font-weight:500;color:#6E6E7C">1人500円</span><br><span class="en">¥500 <ruby>for<rt>フォー</rt></ruby> one（　）</span></div><div class="mo"><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>person<rt>パースン</rt></ruby></span></button><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>cost<rt>コスト</rt></ruby></span></button></div><div class="fb y">そう！　「1人」。</div><div class="fb n">おしい。<span class="en"><ruby>person<rt>パースン</rt></ruby></span> が 入ります。「1人」。</div></div>
@@ -338,7 +343,7 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 
 <section class="card prac"><h2><span class="num">5</span><span class="ttl2">やって みよう</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
 <p class="big">ぜんぶで <b>20もん</b>。できなくても だいじょうぶ。<b>答えを見てから、もう一度</b> やれば それで よいです。</p>
-<div class="cknote"><i></i>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</div>
+<div class="cknote"><i></i><span>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</span></div>
 <div class="q"><div class="qh"><span class="n2">1</span>（　）に 1つ 入れよう</div>
 <p class="qs">上の カード を 見ながらで かまいません。（10問）</p>
 <ol class="items">

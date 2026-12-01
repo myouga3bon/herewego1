@@ -251,7 +251,11 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
   .abar,.home,.spk{display:none;}
   .ans{display:block;}
 }
-</style></head><body>
+</style><style id="modes4">.modes .mbtn.m-base{border-color:#9BC96B;background:#F5FBEC;color:#3C7A14;}
+a.mbtn.m-mid{border-color:#CBB0EE;background:#F6F0FF;color:#6A23B8;}
+.modes{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;margin-left:0!important;margin-right:0!important;gap:6px;}
+@media screen and (max-width:480px){.modes{gap:3px!important;flex-wrap:nowrap}.modes .mbtn{padding-left:7px!important;padding-right:7px!important;font-size:12px!important;white-space:nowrap}}</style>
+</head><body>
 <div class="gauge">
   <div class="cap"></div>
   <div class="body"><div class="fill" id="gfill"></div></div>
@@ -273,8 +277,9 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <div class="wrap">
 <header>
   <div class="modes">
-    <a class="mbtn m-base" href="dl-3.html">基本</a>
-    <a class="mbtn m-sim" href="dl-3.html">シンプル</a>
+    <a class="mbtn m-base" href="dl-3.html">くわしく</a>
+    <a class="mbtn m-sim" href="dl-3.html?m=futsu">ふつう</a>
+    <a class="mbtn m-mid" href="dl-3-mid.html">シンプル</a>
     <span class="mbtn m-ss on">超シンプル</span>
   </div>
   <h1>次の バスは 何時に 来ますか<small>Daily Life 3　教科書 p.94</small></h1>
@@ -320,7 +325,7 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 
 <section class="card prac"><h2><span class="num">5</span><span class="ttl2">やって みよう</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
 <p class="big">ぜんぶで <b>20もん</b>。できなくても だいじょうぶ。<b>答えを見てから、もう一度</b> やれば それで よいです。</p>
-<div class="cknote"><i></i>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</div>
+<div class="cknote"><i></i><span>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</span></div>
 <div class="q"><div class="qh"><span class="n2">1</span>（　）に 1つ 入れよう</div>
 <p class="qs">上の カード を 見ながらで かまいません。（10問）</p>
 <ol class="items">
