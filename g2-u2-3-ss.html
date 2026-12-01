@@ -271,6 +271,10 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
  .lines div.gl i{min-width:0 !important}
 }
 </style>
+<style id="modes4">.modes .mbtn.m-base{border-color:#9BC96B;background:#F5FBEC;color:#3C7A14;}
+a.mbtn.m-mid{border-color:#CBB0EE;background:#F6F0FF;color:#6A23B8;}
+.modes{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;margin-left:0!important;margin-right:0!important;gap:6px;}
+@media screen and (max-width:480px){.modes{gap:3px!important;flex-wrap:nowrap}.modes .mbtn{padding-left:7px!important;padding-right:7px!important;font-size:12px!important;white-space:nowrap}}</style>
 </head><body>
 <div class="gauge">
   <div class="cap"></div>
@@ -293,8 +297,9 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <div class="wrap">
 <header>
   <div class="modes">
-    <a class="mbtn m-base" href="g2-u2-3.html">基本</a>
-    <a class="mbtn m-sim" href="g2-u2-3.html">シンプル</a>
+    <a class="mbtn m-base" href="g2-u2-3.html">くわしく</a>
+    <a class="mbtn m-sim" href="g2-u2-3.html?m=futsu">ふつう</a>
+    <a class="mbtn m-mid" href="g2-u2-3-mid.html">シンプル</a>
     <span class="mbtn m-ss on">超シンプル</span>
   </div>
   <h1>わたしは 彼は やさしいと 思います<small>Unit 2-3　教科書 p.24〜25</small></h1>
@@ -331,10 +336,10 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 <table class="kind kw">
       <thead><tr><th>ことば</th><th>意味</th><th>れい</th></tr></thead>
       <tbody>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>think<rt>スィンク</rt></ruby></span></td><td class="k">わたしは～だと思う</td><td class="e"><u>I think</u> you did a great job.</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>know<rt>ノウ</rt></ruby></span></td><td class="k">わたしは～だと知っている</td><td class="e"><u>I know</u> he is kind.</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>hope<rt>ホウプ</rt></ruby></span></td><td class="k">わたしは～だといいと思う</td><td class="e"><u>I hope</u> you like it.</td></tr>
-        <tr><td class="k"><svg class="pn"><use href="#i-pen"/></svg><span class="en"><ruby>I&#39;m<rt>アイム</rt></ruby> <ruby>sure<rt>シュア</rt></ruby></span></td><td class="k">きっと～だと思う</td><td class="e"><u>I&#39;m sure</u> you can do it.</td></tr>
+        <tr><td class="k"><span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>think<rt>スィンク</rt></ruby></span></td><td class="k">わたしは～だと思う</td><td class="e"><u>I think</u> you did a great job.</td></tr>
+        <tr><td class="k"><span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>know<rt>ノウ</rt></ruby></span></td><td class="k">わたしは～だと知っている</td><td class="e"><u>I know</u> he is kind.</td></tr>
+        <tr><td class="k"><span class="en"><ruby>I<rt>アイ</rt></ruby> <ruby>hope<rt>ホウプ</rt></ruby></span></td><td class="k">わたしは～だといいと思う</td><td class="e"><u>I hope</u> you like it.</td></tr>
+        <tr><td class="k"><span class="en"><ruby>I&#39;m<rt>アイム</rt></ruby> <ruby>sure<rt>シュア</rt></ruby></span></td><td class="k">きっと～だと思う</td><td class="e"><u>I&#39;m sure</u> you can do it.</td></tr>
       </tbody>
     </table>
 <div class="mini"><div class="mh"><span class="dot"></span>ちょっと チェック</div><div class="mq">ただしいのは どっち？<br><span style="font-size:14px;font-weight:500;color:#6E6E7C">彼は あなたが よくやったと 思って います。</span></div><div class="mo"><button class="opt" onclick="pick(this,0)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>think<rt>スィンク</rt></ruby> <ruby>you<rt>ユー</rt></ruby> <ruby>did<rt>ディッド</rt></ruby> <ruby>a<rt>ア</rt></ruby> <ruby>great<rt>グレイト</rt></ruby> <ruby>job<rt>ジョブ</rt></ruby>.</span></button><button class="opt" onclick="pick(this,1)"><span class="en"><ruby>He<rt>ヒー</rt></ruby> <ruby>thinks<rt>スィンクス</rt></ruby> <ruby>you<rt>ユー</rt></ruby> <ruby>did<rt>ディッド</rt></ruby> <ruby>a<rt>ア</rt></ruby> <ruby>great<rt>グレイト</rt></ruby> <ruby>job<rt>ジョブ</rt></ruby>.</span></button></div><div class="fb y">そう！　主語が <span class="en"><ruby>He<rt>ヒー</rt></ruby></span> なので <b><span class="en"><ruby>thinks<rt>スィンクス</rt></ruby></span></b>。</div><div class="fb n">おしい。主語が <span class="en"><ruby>He<rt>ヒー</rt></ruby></span> なので <b><span class="en"><ruby>thinks<rt>スィンクス</rt></ruby></span></b>。</div></div>
@@ -342,7 +347,7 @@ body.redoing .prac > h2 .ttl2::after{content:"（まちがえた問題）";font-
 
 <section class="card prac"><h2><span class="num">5</span><span class="ttl2">やって みよう</span><button class="ksm" onclick="toggleKanaBlock(this)">カタカナ</button></h2>
 <p class="big">ぜんぶで <b>22もん</b>。できなくても だいじょうぶ。<b>答えを見てから、もう一度</b> やれば それで よいです。</p>
-<div class="cknote"><i></i>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</div>
+<div class="cknote"><i></i><span>まちがえた問題は、左の <b>番号</b> を押すと ✓ が つきます。</span></div>
 <div class="q"><div class="qh"><span class="n2">1</span>どちらが 正しい？</div>
 <p class="qs">えらんで、（　）に ア か イ を 書こう。（2問）</p>
 <ol class="items">
